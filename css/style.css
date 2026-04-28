@@ -1,0 +1,27 @@
+:root {
+  --text-color: #212121;
+  --accent-color: #2196f3;
+  --addtext-color: #757575;
+  --logo-color: #000;
+  --main-color: #fff;
+  --footer-contact: rgba(255, 255, 255, 0.6);
+  --background-color: #2f303a;
+  --team-background-color: #f5f4fa;
+  --portfolio-line: #ececec;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  
+}
+
+/* --- КОНТЕЙНЕР --- */
+.container {
+  width: 1200px;
+  padding: 0 15px;
+  margin: 0 auto;
+  outline: 1px solid red;
+}
+
+
+
